@@ -545,10 +545,11 @@ a.cs-link::after {
   z-index: 300;
 }
 
-/* TOP bubble — "you and i are polar opposites" */
+/* FIRST bubble — "you and i are polar opposites". Sits below the pill:
+   the pill is at the very top of the page, so a bubble above it gets cut off. */
 a.cs-link::before {
   content: attr(data-quip-top);
-  bottom: calc(100% + 8px);
+  top: calc(100% + 8px);
   transform: translateY(4px) rotate(-2deg);
 }
 a.cs-link:hover::before {
@@ -559,7 +560,8 @@ a.cs-link:hover::before {
 /* BOTTOM bubble — "If your code crashes..." */
 a.cs-link::after {
   content: attr(data-quip);
-  top: calc(100% + 8px);
+  top: calc(100% + 56px);
+  right: 28px;
   transform: translateY(-4px) rotate(2deg);
 }
 a.cs-link:hover::after {
