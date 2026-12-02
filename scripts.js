@@ -147,10 +147,15 @@ const updatesData = [
   ["assignments", "AHUL261: Submission 4 · Portfolio Entry 4 on Blackboard by 23:59 (2 of 5 left)", "2026-11-30", "2026-11-24"],
   ["assignments", "AHUL261: Submission 5 · Portfolio Entry 5 on Blackboard by 23:59 (last one)", "2026-12-07", "2026-12-01"],
   ["quizzes", "AENP225: Cycle 2 viva & demo, G2", "2026-11-30"],
-  ["quizzes", "AENP225: Electrical lab quiz · 15:30-16:30 (slot the class proposed, 25 Nov)", "2026-12-07"],
+  ["quizzes", "AENP225: Electrical lab quiz · 16:00, 30 min · cycle 2 experiments (short answers, MCQ, small numericals) · venue TBA (Anandarup sir, 1 Dec)", "2026-12-07"],
   ["quizzes", "AENL228: Lab exam · regular lab slot (G2 09:00, G1 16:00), M2-2-031", "2026-12-08"],
   ["quizzes", "ASBL100: Bio lab exam", "2026-12-11"],
-  ["assignments", "AENL226: Power electronics assignment on Blackboard · groups of 2 (Anandarup sir, 25 Nov)", "2026-12-13"]
+  ["assignments", "AENL226: Power electronics assignment on Blackboard · groups of 2 (Anandarup sir, 25 Nov)", "2026-12-13"],
+  ["quizzes", "AHUL261: End-term exam · report 13:30 · Lecture Hall · <a href=\"exams\">details →</a>", "2026-12-17"],
+  ["quizzes", "ASBL100: End-term exam · report 17:30 · Classroom 7 / Classroom 8 · <a href=\"exams\">details →</a>", "2026-12-19"],
+  ["quizzes", "AENL228: End-term exam · report 08:30 · Lecture Hall · <a href=\"exams\">details →</a>", "2026-12-21"],
+  ["quizzes", "AENL226: End-term exam · report 13:30 · Classroom 5 / Classroom 6 · <a href=\"exams\">details →</a>", "2026-12-22"],
+  ["quizzes", "AHUL256: End-term exam · report 08:30 · Classroom 3 / Classroom 4 · <a href=\"exams\">details →</a>", "2026-12-23"]
 ];
 
 function renderUpdates() {
@@ -357,7 +362,10 @@ const DAYS_OFF = {
   "2026-10-28": "Mid-sem exams", "2026-10-29": "Mid-sem exams",
   "2026-11-09": "Deepawali",
   "2026-12-02": "UAE National Day", "2026-12-03": "UAE National Day",
-  "2026-12-04": "UAE National Day"
+  "2026-12-04": "UAE National Day",
+  "2026-12-17": "End-term exams", "2026-12-18": "End-term exams",
+  "2026-12-21": "End-term exams", "2026-12-22": "End-term exams",
+  "2026-12-23": "End-term exams"
 };
 
 // Make-up days: this date runs that weekday's timetable (Thu 5 Nov = Monday,
@@ -415,7 +423,7 @@ function updateLiveClassStatus() {
 
   const offReason = dayOffReason(now);
   if (offReason && dayKey >= 1 && dayKey <= 5) {
-    const exams = offReason === "Mid-sem exams";
+    const exams = /exams$/.test(offReason);
     statusEl.innerHTML = `
       <div class="tracker-hero-body">
         <div class="tracker-main-info">

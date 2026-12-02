@@ -25,12 +25,13 @@
 
   // Same papers as exams.js; duplicated so the home page needn't load it.
   // `report` is when students must be in the hall, 30 min before the start.
+  // End-term papers (Academics mail, 1 Dec 2026).
   const PAPERS = [
-    { code: "AHUL256", name: "Critical Thinking", at: new Date(2026, 9, 24, 10, 30), report: new Date(2026, 9, 24, 10, 0) },
-    { code: "ASBL100", name: "Introductory Biology for Engineers", at: new Date(2026, 9, 26, 11, 30), report: new Date(2026, 9, 26, 11, 0) },
-    { code: "AHUL261", name: "Introduction to Psychology", at: new Date(2026, 9, 27, 14, 30), report: new Date(2026, 9, 27, 14, 0) },
-    { code: "AENL226", name: "Power Electronics and Power Systems", at: new Date(2026, 9, 28, 14, 30), report: new Date(2026, 9, 28, 14, 0), calc: true },
-    { code: "AENL228", name: "Measurement & Instrumentation", at: new Date(2026, 9, 29, 8, 30), report: new Date(2026, 9, 29, 8, 0), calc: true }
+    { code: "AHUL261", name: "Introduction to Psychology", at: new Date(2026, 11, 17, 14, 0), report: new Date(2026, 11, 17, 13, 30), room: "Lecture Hall" },
+    { code: "ASBL100", name: "Introductory Biology for Engineers", at: new Date(2026, 11, 19, 18, 0), report: new Date(2026, 11, 19, 17, 30), room: "Classroom 7 / Classroom 8" },
+    { code: "AENL228", name: "Measurement & Instrumentation for Energy Systems", at: new Date(2026, 11, 21, 9, 0), report: new Date(2026, 11, 21, 8, 30), room: "Lecture Hall", calc: true },
+    { code: "AENL226", name: "Power Electronics and Power Systems", at: new Date(2026, 11, 22, 14, 0), report: new Date(2026, 11, 22, 13, 30), room: "Classroom 5 / Classroom 6", calc: true },
+    { code: "AHUL256", name: "Critical Thinking", at: new Date(2026, 11, 23, 9, 0), report: new Date(2026, 11, 23, 8, 30), room: "Classroom 3 / Classroom 4" }
   ];
 
   // Sparky and the exam-day card read this, exam mode or not.

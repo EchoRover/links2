@@ -89,6 +89,9 @@ const NO_CLASS = {
     "2026-11-09": "Deepawali",
     "2026-12-02": "UAE National Day", "2026-12-03": "UAE National Day",
     "2026-12-04": "UAE National Day",
+    "2026-12-17": "End-term exams", "2026-12-18": "End-term exams",
+    "2026-12-21": "End-term exams", "2026-12-22": "End-term exams",
+    "2026-12-23": "End-term exams",
 };
 
 // Make-up days (Vice-Provost email, 29 Oct 2026): this date runs that

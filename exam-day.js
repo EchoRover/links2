@@ -5,7 +5,7 @@
 // it starts: a live countdown to report time, the report/start times, a
 // kit checklist (ticks stay on this device) and a link to the portions.
 // Papers come from window.MIDSEM_PAPERS (exam-mode.js), so dates live in
-// one place. The schedule PDF lists no rooms, so the card doesn't either.
+// one place. Rooms show when the paper has one.
 //
 //   ?examday=ASBL100   preview the card for any paper, any day
 // ============================================================
@@ -98,6 +98,7 @@
         <span><small>report</small> ${hm(p.report)}</span>
         <span><small>starts</small> ${hm(p.at)}</span>
         <span><small>date</small> ${day}</span>
+        ${p.room ? `<span><small>room</small> ${p.room}</span>` : ""}
       </div>
       <p class="ed-tip">${s.tip}</p>
       <ul class="ed-kit">

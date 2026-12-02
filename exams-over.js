@@ -1,5 +1,5 @@
 // ============================================================
-// exams-over.js — "mid-sems are over" card + confetti (exams.html only)
+// exams-over.js — "end-sems are over" card + confetti (exams.html only)
 //
 // Switches itself on once the last paper in EXAMS (exams.js) has finished,
 // i.e. two hours after its start time. Confetti uses the five paper colours.
@@ -30,7 +30,7 @@
     "The slides will not miss you. You will not miss them.",
     "You may now open YouTube without guilt.",
     "Your brain has been returned to factory settings.",
-    "Nobody asks about mid-sems in job interviews. Probably."
+    "Nobody asks about end-sems in job interviews. Probably."
   ];
   const line = LINES[Math.floor(Math.random() * LINES.length)];
 
