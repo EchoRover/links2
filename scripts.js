@@ -26,7 +26,11 @@ const linksData = {
       more: {
         Outlook: "https://outlook.office.com/",
         CGPA: "cgpa",
-        Kortext: "https://read.kortext.com/library/books"
+        Kortext: "https://read.kortext.com/library/books",
+        Website: "https://iitdabudhabi.ac.ae/",
+        Faculty: "https://iitdabudhabi.ac.ae/faculty",
+        "Printer Code": "https://10.20.204.14/login/",
+        "Staff Printer": "https://10.20.11.124/wcd/spa_login.html"
       }
     },
     schedule: {
@@ -148,7 +152,8 @@ const updatesData = [
   ["assignments", "AHUL261: Submission 5 · Portfolio Entry 5 on Blackboard by 23:59 (last one)", "2026-12-07", "2026-12-01"],
   ["quizzes", "AENP225: Cycle 2 viva & demo, G2", "2026-11-30"],
   ["quizzes", "AENP225: Electrical lab quiz · 16:00, 30 min · cycle 2 experiments (short answers, MCQ, small numericals) · venue TBA (Anandarup sir, 1 Dec)", "2026-12-07"],
-  ["quizzes", "AENL228: Lab exam · regular lab slot (G2 09:00, G1 16:00), M2-2-031", "2026-12-08"],
+  ["quizzes", "AENL228: Lab exam, G1 · M2-2-031", "2026-12-08"],
+  ["quizzes", "AENL228: Lab exam, G2 · regular lab slot 09:00-10:50, M2-2-031", "2026-12-09"],
   ["quizzes", "ASBL100: Bio lab exam", "2026-12-11"],
   ["assignments", "AENL226: Power electronics assignment on Blackboard · groups of 2 (Anandarup sir, 25 Nov)", "2026-12-13"],
   ["quizzes", "AHUL261: End-term exam · report 13:30 · Lecture Hall · <a href=\"exams\">details →</a>", "2026-12-17"],

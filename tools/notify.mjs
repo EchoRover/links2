@@ -141,7 +141,7 @@ if (today >= TERM.start && today <= TERM.end && !holiday) {
                key: `cls:${today}:${x.s}:${x.code}:${x.grp}` });
   }
 
-  // Bus: every Dorms -> Campus shuttle (from 90 min before) that still lands 5+ min before each
+  // Bus: the last 2 Dorms -> Campus shuttles (within 60 min) that still land 5+ min before each
   // group's first in-person class, pinged 10 min before it leaves KCA 1&2. Phones that said
   // "I'm on campus" today (notification button, or the app saw them there) are skipped.
   const bus = vm.runInNewContext(readFileSync(new URL("bus-core.js", ROOT), "utf8")
@@ -153,7 +153,7 @@ if (today >= TERM.start && today <= TERM.end && !holiday) {
   const at = (m) => `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
   for (const [g, x] of targets) {
     if (!x) continue;
-    const ok = trips.filter((r) => r.arriveMins <= tmin(x.s) - 5 && r.departMins >= tmin(x.s) - 90);
+    const ok = trips.filter((r) => r.arriveMins <= tmin(x.s) - 5 && r.departMins >= tmin(x.s) - 60).slice(-2);
     ok.forEach((t, i) => {
       const lead = t.departMins - mins;
       if (lead <= 0 || lead > 10) return;

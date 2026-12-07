@@ -29,6 +29,21 @@ if (!document.querySelector('script[src^="push.js"]')) {
 
   navigator.serviceWorker.register("/sw.js").catch(() => {});
 
+  // Auto-update: each return to the app re-checks sw.js. A new deploy has a new
+  // VERSION, so the new worker installs, takes over, and the page reloads once
+  // (not while someone is typing). First install has no old controller: no reload.
+  const hadController = !!navigator.serviceWorker.controller;
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden) navigator.serviceWorker.getRegistration().then((r) => r && r.update()).catch(() => {});
+  });
+  let reloaded = false;
+  navigator.serviceWorker.addEventListener("controllerchange", () => {
+    const a = document.activeElement;
+    if (!hadController || reloaded || (a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))) return;
+    reloaded = true;
+    location.reload();
+  });
+
   navigator.serviceWorker.addEventListener("message", (e) => {
     const d = e.data || {};
     if (d.type === "slides") slideList = d.slides;
