@@ -156,6 +156,7 @@ const updatesData = [
   ["quizzes", "AENL228: Lab exam, G2 · regular lab slot 09:00-10:50, M2-2-031", "2026-12-09"],
   ["quizzes", "ASBL100: Bio lab exam", "2026-12-11"],
   ["assignments", "AENL226: Power electronics assignment on Blackboard · groups of 2 (Anandarup sir, 25 Nov)", "2026-12-13"],
+  ["quizzes", "AENL226: Power Electronics quiz 3 · 14:30-15:30 · syllabus incl. diode and thyristor · venue TBA (Anandarup sir, 11 Dec)", "2026-12-15"],
   ["quizzes", "AHUL261: End-term exam · report 13:30 · Lecture Hall · <a href=\"exams\">details →</a>", "2026-12-17"],
   ["quizzes", "ASBL100: End-term exam · report 17:30 · Classroom 7 / Classroom 8 · <a href=\"exams\">details →</a>", "2026-12-19"],
   ["quizzes", "AENL228: End-term exam · report 08:30 · Lecture Hall · <a href=\"exams\">details →</a>", "2026-12-21"],
