@@ -16,7 +16,7 @@
 // ============================================================
 
 // <offline-manifest> written by tools/build_offline.py, do not edit by hand
-const VERSION = "1532413c7109";
+const VERSION = "9c1cff3a8646";
 const SHELL = [
 "/404",
 "/admin-upload.js",

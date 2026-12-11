@@ -22,8 +22,15 @@ const EXAMS = [
     topics: [] },
   { code: "ASBL100", name: "Introductory Biology for Engineers",
     date: "2026-12-19", report: "17:30", start: "18:00",
-    note: "Room: Classroom 7 / Classroom 8. Portions not announced yet.",
-    topics: [] },
+    note: "Room: Classroom 7 / Classroom 8. Only what was taught after the mid-sem (L1-L22 not included).",
+    topics: [
+      { t: "L23 Cancer I", link: N("ASBL100", "Lecture-23-cancer") },
+      { t: "L25 Cancer II", link: N("ASBL100", "Lecture-25-cancer-II") },
+      { t: "L27 Cancer III", link: N("ASBL100", "Lecture-27-cancer-III") },
+      { t: "L28 Infection and disease I", link: N("ASBL100", "Lecture-28-Infection-and-disease") },
+      { t: "L29 Infection and disease II", link: N("ASBL100", "Lecture-29-Infection-and-disease-II") },
+      { t: "L30 Bacteria", link: N("ASBL100", "Lecture30-bacteria") }
+    ] },
   { code: "AENL228", name: "Measurement & Instrumentation for Energy Systems",
     date: "2026-12-21", report: "08:30", start: "09:00",
     note: "Room: Lecture Hall. Portions not announced yet.",
