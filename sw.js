@@ -16,7 +16,7 @@
 // ============================================================
 
 // <offline-manifest> written by tools/build_offline.py, do not edit by hand
-const VERSION = "9c1cff3a8646";
+const VERSION = "b8f9bf498612";
 const SHELL = [
 "/404",
 "/admin-upload.js",
@@ -162,6 +162,8 @@ const SLIDES = [
 "/notes/AENL226/PE-L2-power-switches.pdf",
 "/notes/AENL226/PE-L3-switch-losses.pdf",
 "/notes/AENL226/PE-L4-dc-dc-part1.pdf",
+"/notes/AENL226/PE-L8-rectifier-single-phase.pdf",
+"/notes/AENL226/PE-L9-rectifier-3phase.pdf",
 "/notes/AENL226/PE-problem-set-1.pdf",
 "/notes/AENL226/PE-problem-sheet-2.pdf",
 "/notes/AENL226/PS-L1-course-overview.pdf",
@@ -199,6 +201,7 @@ const SLIDES = [
 "/notes/AENL228/assignment-1.pdf",
 "/notes/AENL228/module-1-slides.pdf",
 "/notes/AENL228/module-2-slides-part-1.pdf",
+"/notes/AENL228/module-2-slides-part-2.pdf",
 "/notes/AENP200/AETP-715-Clean-Energy-Technology-Lab.pdf",
 "/notes/AENP200/Buildings-and-digital-twin-experiment-manual.pdf",
 "/notes/AENP200/Electric-Heat-Pump-and-VCRS-Student-Handbook.pdf",
@@ -226,6 +229,7 @@ const SLIDES = [
 "/notes/AHUL261/08-memory-and-forgetting.pdf",
 "/notes/AHUL261/AHUL261-Introduction-to-Psychology-Revised-Course-Outline.pdf",
 "/notes/AHUL261/Intelligence.pdf",
+"/notes/AHUL261/Personality.pdf",
 "/notes/ASBL100/Day-1-Biology-lab-pH-meter-basics.pdf",
 "/notes/ASBL100/Day-2-Biology-lab-Saurabh-Friday-11Sept2026.pdf",
 "/notes/ASBL100/Day-3-Biology-lab-IIT-AbuDhabi-Experiment-2-Amylase.pdf",
@@ -258,6 +262,13 @@ const SLIDES = [
 "/notes/ASBL100/Lecture-28-Infection-and-disease.pdf",
 "/notes/ASBL100/Lecture-29-Infection-and-disease-II.pdf",
 "/notes/ASBL100/Lecture30-bacteria.pdf",
+"/notes/ASBL100/Lecture31-Bacterial-Pathogenesis.pdf",
+"/notes/ASBL100/Lecture32-Bacterial-Pathogenesis-II.pdf",
+"/notes/ASBL100/Lecture33-Virus.pdf",
+"/notes/ASBL100/Lecture34-Virus-in-action.pdf",
+"/notes/ASBL100/Lecture35-Immune-system.pdf",
+"/notes/ASBL100/Lecture36-Immune-system-II.pdf",
+"/notes/ASBL100/Lecture37-Adaptive-immunity-I.pdf",
 "/notes/ASBL100/Microscopy-Plant-Cell.pdf",
 "/notes/ASBL100/PCR.pdf",
 "/notes/ASBL100/Quiz2.pdf",
