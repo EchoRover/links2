@@ -16,7 +16,7 @@
 // ============================================================
 
 // <offline-manifest> written by tools/build_offline.py, do not edit by hand
-const VERSION = "548cf235e75f";
+const VERSION = "f64efa3266da";
 const SHELL = [
 "/404",
 "/admin-upload.js",
@@ -159,6 +159,7 @@ const SLIDES = [
 "/notes/AENL226/Minor1-soln-power-elec.pdf",
 "/notes/AENL226/Minor1.pdf",
 "/notes/AENL226/PE-L1-introduction.pdf",
+"/notes/AENL226/PE-L10-thyristor-rectifier.pdf",
 "/notes/AENL226/PE-L2-power-switches.pdf",
 "/notes/AENL226/PE-L3-switch-losses.pdf",
 "/notes/AENL226/PE-L4-dc-dc-part1.pdf",
@@ -166,6 +167,8 @@ const SLIDES = [
 "/notes/AENL226/PE-L9-rectifier-3phase.pdf",
 "/notes/AENL226/PE-problem-set-1.pdf",
 "/notes/AENL226/PE-problem-sheet-2.pdf",
+"/notes/AENL226/PE-problem-sheet-3.pdf",
+"/notes/AENL226/PE-problem-sheet-4.pdf",
 "/notes/AENL226/PS-L1-course-overview.pdf",
 "/notes/AENL226/PS-L2-3-system-modelling.pdf",
 "/notes/AENL226/PS-L4-per-unit.pdf",
@@ -174,6 +177,7 @@ const SLIDES = [
 "/notes/AENL226/PS-notes-with-L6.pdf",
 "/notes/AENL226/PS-power-flow-notes.pdf",
 "/notes/AENL226/PS-ybus-formation.pdf",
+"/notes/AENL226/Quiz2-answers.pdf",
 "/notes/AENL226/T1-per-unit.pdf",
 "/notes/AENL226/T2-ybus-branch-data.pdf",
 "/notes/AENL226/T2-ybus.pdf",
@@ -185,6 +189,10 @@ const SLIDES = [
 "/notes/AENL226/Tut-sol-Switching-and-conduction-losses.pdf",
 "/notes/AENL226/Tut-solution-complex-power-and-phasor-analysis.pdf",
 "/notes/AENL226/Tutorial-1-Sheet-solun.pdf",
+"/notes/AENL226/Tutorial-10-diode-rectifiers-THD-PF.pdf",
+"/notes/AENL226/Tutorial-11-AC-DC-converter.pdf",
+"/notes/AENL226/Tutorial-7-solutions.pdf",
+"/notes/AENL226/Tutorial-9-VSC.pdf",
 "/notes/AENL226/Tutorial-Sheet8.pdf",
 "/notes/AENL226/Tutorial-and-Solution-2.pdf",
 "/notes/AENL226/Tutorial-sheet-7.pdf",
@@ -269,6 +277,7 @@ const SLIDES = [
 "/notes/ASBL100/Lecture35-Immune-system.pdf",
 "/notes/ASBL100/Lecture36-Immune-system-II.pdf",
 "/notes/ASBL100/Lecture37-Adaptive-immunity-I.pdf",
+"/notes/ASBL100/Lecture38-Adaptive-immunity-II.pdf",
 "/notes/ASBL100/Microscopy-Plant-Cell.pdf",
 "/notes/ASBL100/PCR.pdf",
 "/notes/ASBL100/Quiz2.pdf",
