@@ -16,7 +16,11 @@
 // ============================================================
 
 // <offline-manifest> written by tools/build_offline.py, do not edit by hand
+<<<<<<< Updated upstream
 const VERSION = "ce0a0cb3de65";
+=======
+const VERSION = "927f25ab6874";
+>>>>>>> Stashed changes
 const SHELL = [
 "/404",
 "/admin-upload.js",

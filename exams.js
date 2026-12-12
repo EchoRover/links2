@@ -20,6 +20,7 @@ const EXAMS = [
     date: "2026-12-17", report: "13:30", start: "14:00",
     note: "Room: Lecture Hall. Full syllabus, weighted toward after the mid-sem. Conformity, motivation, stress and relationships have no slides: read Feldman ch. 10, 14 and the outline.",
     topics: [
+      { h: "Pre-mid lectures" },
       { t: "Introduction", link: N("AHUL261", "01-introduction") },
       { t: "History of psychology", link: N("AHUL261", "02-history-of-psychology") },
       { t: "Thinking like a psychological scientist", link: N("AHUL261", "03-thinking-like-a-psych-scientist") },
@@ -28,18 +29,21 @@ const EXAMS = [
       { t: "Sensation and perception", link: N("AHUL261", "06-sensation-and-perception") },
       { t: "Conditioning and learning", link: N("AHUL261", "07-conditioning-and-learning") },
       { t: "Memory and forgetting", link: N("AHUL261", "08-memory-and-forgetting") },
+      { h: "Post-mid (most marks)" },
       { t: "Intelligence (post-mid)", link: N("AHUL261", "Intelligence") },
       { t: "Conformity and obedience: Asch, Milgram (post-mid)" },
       { t: "Personality (post-mid)", link: N("AHUL261", "Personality") },
       { t: "Motivation and emotion, Feldman ch. 10 (post-mid)" },
       { t: "Stress, coping, wellbeing, relationships, Feldman ch. 14 (post-mid)" },
       { t: "Integration: psychology for tech and your future, its limits" },
+      { h: "Course docs" },
       { t: "Course outline (week-by-week readings)", link: N("AHUL261", "AHUL261-Introduction-to-Psychology-Revised-Course-Outline") }
     ] },
   { code: "ASBL100", name: "Introductory Biology for Engineers",
     date: "2026-12-19", report: "17:30", start: "18:00",
     note: "Room: Classroom 7 / Classroom 8. Only what was taught after the mid-sem (L1-L22 not included).",
     topics: [
+      { h: "Lectures" },
       { t: "L23 Cancer I", link: N("ASBL100", "Lecture-23-cancer") },
       { t: "L25 Cancer II", link: N("ASBL100", "Lecture-25-cancer-II") },
       { t: "L27 Cancer III", link: N("ASBL100", "Lecture-27-cancer-III") },
@@ -54,14 +58,17 @@ const EXAMS = [
       { t: "L36 Immune system II", link: N("ASBL100", "Lecture36-Immune-system-II") },
       { t: "L37 Adaptive immunity I", link: N("ASBL100", "Lecture37-Adaptive-immunity-I") },
       { t: "L38 Adaptive immunity II: antibodies", link: N("ASBL100", "Lecture38-Adaptive-immunity-II") },
+      { h: "Practice" },
       { t: "Quiz 2", link: N("ASBL100", "Quiz2") }
     ] },
   { code: "AENL228", name: "Measurement & Instrumentation for Energy Systems",
     date: "2026-12-21", report: "08:30", start: "09:00",
     note: "Room: Lecture Hall. Full syllabus, weighted toward after the mid-sem (Module 2 part 2 and Prof. Ankur Gupta's Modules 3 to 5).",
     topics: [
+      { h: "Pre-mid (Prof. Ravi Kumar)" },
       { t: "Module 1: fundamentals, errors, statistics", link: N("AENL228", "module-1-slides") },
       { t: "Module 2 part 1: sensors, strain, pressure, level, humidity", link: N("AENL228", "module-2-slides-part-1") },
+      { h: "Post-mid (most marks)" },
       { t: "Module 2 part 2: density, flow, temperature (post-mid)", link: N("AENL228", "module-2-slides-part-2") },
       { t: "M3 L2 Power measurement and DSO (post-mid)", link: N("AENL228", "Module-03-Lecture-02") },
       { t: "M4 L1 Microcontroller-based DAQ (post-mid)", link: N("AENL228", "Module-04-Lecture-01") },
@@ -71,43 +78,61 @@ const EXAMS = [
       { t: "M5 L3 Frequency via AC bridges, Wien (post-mid)", link: N("AENL228", "Module-05-Lecture-03") },
       { t: "M5 L6 Op-amp voltage follower (post-mid)", link: N("AENL228", "Module-05-Lecture-06") },
       { t: "M5 L7 Active filters (post-mid)", link: N("AENL228", "Module-05-Lecture-07") },
+      { h: "Assignments" },
       { t: "Assignment 1", link: N("AENL228", "assignment-1") }
     ] },
   { code: "AENL226", name: "Power Electronics and Power Systems",
     date: "2026-12-22", report: "13:30", start: "14:00",
     note: "Room: Classroom 5 / Classroom 6. Full syllabus, weighted toward after the mid-sem (DC-AC, VSC, diode and thyristor rectifiers, Newton-Raphson).",
     topics: [
-      { t: "PE L1 Introduction", link: N("AENL226", "PE-L1-introduction") },
-      { t: "PE L2 Power switches", link: N("AENL226", "PE-L2-power-switches") },
-      { t: "PE L3 Switch losses", link: N("AENL226", "PE-L3-switch-losses") },
-      { t: "PE L4 DC-DC converters", link: N("AENL226", "L4-DC-DC-part1") },
-      { t: "PE L5 DC-AC part 1 (post-mid)", link: N("AENL226", "L5-DC-AC-part1") },
-      { t: "PE L6 DC-AC part 2 (post-mid)", link: N("AENL226", "L6-DC-AC-part2") },
-      { t: "PE L7 DC-AC part 3 (post-mid)", link: N("AENL226", "L7-DC-AC-part3") },
-      { t: "PE Single-phase rectifiers (post-mid)", link: N("AENL226", "PE-L8-rectifier-single-phase") },
-      { t: "PE Three-phase rectifiers (post-mid)", link: N("AENL226", "PE-L9-rectifier-3phase") },
-      { t: "PE Thyristor rectifiers (post-mid)", link: N("AENL226", "PE-L10-thyristor-rectifier") },
-      { t: "PS L1 Course overview", link: N("AENL226", "PS-L1-course-overview") },
-      { t: "PS L2-3 System modelling", link: N("AENL226", "PS-L2-3-system-modelling") },
-      { t: "PS L4 Per-unit", link: N("AENL226", "PS-L4-per-unit") },
-      { t: "PS L5 Component models and bus types", link: N("AENL226", "PS-L5-component-models-bus-types") },
-      { t: "PS L6-7 Power flow equations and Ybus", link: N("AENL226", "PS-L6-7-power-flow-ybus") },
-      { t: "PS Ybus formation", link: N("AENL226", "PS-ybus-formation") },
-      { t: "PS Power flow notes (Newton-Raphson, post-mid)", link: N("AENL226", "PS-power-flow-notes") },
-      { t: "PS Newton-Raphson data, 4-bus and 30-bus (post-mid)", link: N("AENL226", "T3-newton-raphson-data") },
+      { h: "Power electronics lectures (Prof. Das)" },
+      { t: "L1 Introduction", link: N("AENL226", "PE-L1-introduction") },
+      { t: "L2 Power switches", link: N("AENL226", "PE-L2-power-switches") },
+      { t: "L3 Switch losses", link: N("AENL226", "PE-L3-switch-losses") },
+      { t: "L4 DC-DC converters", link: N("AENL226", "L4-DC-DC-part1") },
+      { t: "L5 DC-AC part 1 (post-mid)", link: N("AENL226", "L5-DC-AC-part1") },
+      { t: "L6 DC-AC part 2 (post-mid)", link: N("AENL226", "L6-DC-AC-part2") },
+      { t: "L7 DC-AC part 3 (post-mid)", link: N("AENL226", "L7-DC-AC-part3") },
+      { t: "L8 Single-phase rectifiers (post-mid)", link: N("AENL226", "PE-L8-rectifier-single-phase") },
+      { t: "L9 Three-phase rectifiers (post-mid)", link: N("AENL226", "PE-L9-rectifier-3phase") },
+      { t: "L10 Thyristor rectifiers (post-mid)", link: N("AENL226", "PE-L10-thyristor-rectifier") },
+      { h: "Power systems lectures (Prof. Verma)" },
+      { t: "L1 Course overview", link: N("AENL226", "PS-L1-course-overview") },
+      { t: "L2-3 System modelling", link: N("AENL226", "PS-L2-3-system-modelling") },
+      { t: "L4 Per-unit", link: N("AENL226", "PS-L4-per-unit") },
+      { t: "L5 Component models and bus types", link: N("AENL226", "PS-L5-component-models-bus-types") },
+      { t: "L6-7 Power flow equations and Ybus", link: N("AENL226", "PS-L6-7-power-flow-ybus") },
+      { t: "Notes to read with L6", link: N("AENL226", "PS-notes-with-L6") },
+      { t: "Ybus formation", link: N("AENL226", "PS-ybus-formation") },
+      { t: "Power flow notes: Newton-Raphson (post-mid)", link: N("AENL226", "PS-power-flow-notes") },
+      { t: "Newton-Raphson data, 4-bus and 30-bus (post-mid)", link: N("AENL226", "T3-newton-raphson-data") },
+      { h: "Tutorials and solutions" },
+      { t: "T1 Per-unit: generator, transformer, line on a common base", link: N("AENL226", "T1-per-unit") },
+      { t: "T1 solutions: per-unit", link: N("AENL226", "Tutorial-1-Sheet-solun") },
+      { t: "T2 Ybus formation (shunts, 3-bus)", link: N("AENL226", "T2-ybus") },
+      { t: "T2 branch data: 4-bus and 30-bus Ybus", link: N("AENL226", "T2-ybus-branch-data") },
+      { t: "T2 solutions: Ybus formation", link: N("AENL226", "Tutorial-and-Solution-2") },
+      { t: "T3 Power flow: Gauss-Seidel and Newton-Raphson", link: N("AENL226", "T3-power-flow") },
+      { t: "T4 Complex power and phasor analysis", link: N("AENL226", "T4-complex-power") },
+      { t: "T4 solutions: complex power and phasors", link: N("AENL226", "Tut-solution-complex-power-and-phasor-analysis") },
+      { t: "T5 Power, energy, switching and conduction losses, thermal", link: N("AENL226", "T5-switch-losses-thermal") },
+      { t: "T5 solutions: switching and conduction losses", link: N("AENL226", "Tut-sol-Switching-and-conduction-losses") },
+      { t: "T6 Buck and boost: duty, ripple, critical load", link: N("AENL226", "T6-buck-boost") },
+      { t: "T7 DC-AC: half-bridge and full-bridge inverters", link: N("AENL226", "Tutorial-sheet-7") },
+      { t: "T7 solutions: half/full-bridge inverters", link: N("AENL226", "Tutorial-7-solutions") },
+      { t: "T8 DC-AC: sinusoidal PWM, 1-phase and 3-phase inverters", link: N("AENL226", "Tutorial-Sheet8") },
+      { t: "T9 Three-phase voltage source converter (grid-tied)", link: N("AENL226", "Tutorial-9-VSC") },
+      { t: "T10 Diode rectifiers: THD and power factor", link: N("AENL226", "Tutorial-10-diode-rectifiers-THD-PF") },
+      { t: "T11 AC-DC converters: nonlinear load, harmonics", link: N("AENL226", "Tutorial-11-AC-DC-converter") },
+      { h: "Problem sheets" },
+      { t: "Problem set 1: buck converter losses (MOSFET)", link: N("AENL226", "PE-problem-set-1") },
+      { t: "Problem sheet 2: buck and boost basics", link: N("AENL226", "PE-problem-sheet-2") },
+      { t: "Problem sheet 3: rectifiers", link: N("AENL226", "PE-problem-sheet-3") },
+      { t: "Problem sheet 4: inverters, SPWM", link: N("AENL226", "PE-problem-sheet-4") },
+      { h: "Past papers" },
       { t: "Minor 1 paper", link: N("AENL226", "Minor1") },
       { t: "Minor 1 solutions", link: N("AENL226", "Minor1-soln-power-elec") },
-      { t: "Tutorial 7 DC-AC half/full bridge", link: N("AENL226", "Tutorial-sheet-7") },
-      { t: "Tutorial 7 solutions", link: N("AENL226", "Tutorial-7-solutions") },
-      { t: "Tutorial sheet 8", link: N("AENL226", "Tutorial-Sheet8") },
-      { t: "Tutorial 9 Voltage source converter", link: N("AENL226", "Tutorial-9-VSC") },
-      { t: "Tutorial 10 Diode rectifiers, THD, PF", link: N("AENL226", "Tutorial-10-diode-rectifiers-THD-PF") },
-      { t: "Tutorial 11 AC-DC converter", link: N("AENL226", "Tutorial-11-AC-DC-converter") },
-      { t: "Quiz 2 answers", link: N("AENL226", "Quiz2-answers") },
-      { t: "PE Problem set 1", link: N("AENL226", "PE-problem-set-1") },
-      { t: "PE Problem sheet 2", link: N("AENL226", "PE-problem-sheet-2") },
-      { t: "PE Problem sheet 3 (rectifiers)", link: N("AENL226", "PE-problem-sheet-3") },
-      { t: "PE Problem sheet 4 (inverters, SPWM)", link: N("AENL226", "PE-problem-sheet-4") }
+      { t: "Quiz 2 answers", link: N("AENL226", "Quiz2-answers") }
     ] },
   { code: "AHUL256", name: "Critical Thinking",
     date: "2026-12-23", report: "08:30", start: "09:00",
@@ -153,8 +178,11 @@ function esc(s) {
 
 // Ticked count plus the first unticked topic, which the card shows as
 // "next" so you can pick up where you stopped without opening it.
+// { h } entries are section headings, not tickable topics.
+const tickables = (ex) => ex.topics.filter((tp) => !tp.h);
+
 function progress(ex) {
-  const ts = ex.topics.map((tp) => (typeof tp === "string" ? tp : tp.t));
+  const ts = tickables(ex).map((tp) => (typeof tp === "string" ? tp : tp.t));
   const done = ts.filter((t) => getTick(ex.code, t));
   const next = ts.find((t) => !getTick(ex.code, t));
   return { n: done.length, total: ts.length, next };
@@ -186,7 +214,8 @@ function renderExams() {
 
   list.innerHTML = rows.map(({ ex, date, days }) => {
     const clr = (typeof COURSE_COLORS !== "undefined" && COURSE_COLORS[ex.code]) || "var(--accent)";
-    const topics = ex.topics.map((tp) => (typeof tp === "string" ? { t: tp } : tp));
+    const items = ex.topics.map((tp) => (typeof tp === "string" ? { t: tp } : tp));
+    const topics = items.filter((tp) => !tp.h);
     const prog = progress(ex);
     const ticked = prog.n;
     const early = Number(ex.report.slice(0, 2)) < 9;
@@ -195,7 +224,7 @@ function renderExams() {
     const pct = topics.length ? Math.round((ticked / topics.length) * 100) : 0;
 
     const body = topics.length
-      ? `<ul class="ex-topics">${topics.map((tp) => `
+      ? `<ul class="ex-topics">${items.map((tp) => tp.h ? `<li class="ex-h">${esc(tp.h)}</li>` : `
           <li><label>
             <input type="checkbox" data-code="${ex.code}" data-t="${esc(tp.t)}"${getTick(ex.code, tp.t) ? " checked" : ""}>
             <span>${esc(tp.t)}</span>
@@ -267,7 +296,7 @@ document.addEventListener("click", (e) => {
     return;
   }
   const ex = EXAMS.find((x) => x.code === code);
-  ex.topics.forEach((tp) => setTick(code, typeof tp === "string" ? tp : tp.t, false));
+  tickables(ex).forEach((tp) => setTick(code, typeof tp === "string" ? tp : tp.t, false));
   document.querySelectorAll(`.ex-topics input[data-code="${code}"]`).forEach((b) => { b.checked = false; });
   delete btn.dataset.armed;
   btn.textContent = "reset ticks";
