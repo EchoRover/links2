@@ -22,6 +22,7 @@ const linksData = {
       ERP: "https://iitdadierp.iitd.ac.in/student/login",
       Blackboard: "https://iida.blackboard.com/ultra/course",
       Files: "files",
+      Print: "print",
       Teams: "https://teams.microsoft.com/",
       more: {
         Outlook: "https://outlook.office.com/",

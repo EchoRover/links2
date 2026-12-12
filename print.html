@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script src="install-wall.js?v=2" data-name="linkeen" data-bg="#040b05" data-fg="#e6f8e8" data-accent="#39ff7a"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>linkeen · Print from your phone</title>
+  <meta name="description" content="Print to the campus printers straight from your Android phone. No password.">
+  <meta property="og:site_name" content="linkeen">
+  <meta property="og:title" content="linkeen · Print from your phone">
+  <meta property="og:description" content="Print to the campus printers from your Android phone. No password.">
+  <meta property="og:image" content="https://linkeen.vercel.app/icons/icon-512.png">
+  <meta property="og:url" content="https://linkeen.vercel.app/print">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/png" href="sustainability.png">
+  <script>
+    const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.setAttribute('data-theme', prefersDark ? 'dark' : 'light');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=32">
+  <style>
+    .print-wrap { max-width: 680px; margin: 0 auto; padding-bottom: 48px; }
+    .dl {
+      display: block; text-align: center; text-decoration: none;
+      background: var(--accent-strong, #39ff7a); color: #04210f;
+      font-weight: 700; font-size: 1.1rem; border-radius: 14px;
+      padding: 18px 20px; margin: 20px 0 8px; box-shadow: 0 6px 20px rgba(57,255,122,.25);
+    }
+    .dl small { display: block; font-weight: 500; font-size: .8rem; opacity: .8; margin-top: 3px; }
+    .steps { counter-reset: s; list-style: none; padding: 0; margin: 20px 0; }
+    .steps li {
+      position: relative; padding: 12px 0 12px 44px; border-bottom: 1px solid var(--border-soft);
+    }
+    .steps li:before {
+      counter-increment: s; content: counter(s);
+      position: absolute; left: 0; top: 10px; width: 28px; height: 28px;
+      background: var(--accent-soft); color: var(--accent-strong, #2f8f5b);
+      border-radius: 50%; display: grid; place-items: center; font-weight: 700;
+    }
+    .note { background: var(--surface-elevated); border: 1px solid var(--border-soft);
+      border-radius: 12px; padding: 14px 16px; margin: 16px 0; font-size: .92rem; }
+    .note b { color: var(--accent-strong, #2f8f5b); }
+    .ios { opacity: .75; font-size: .9rem; }
+  </style>
+</head>
+<body class="archive-page">
+  <div id="bg" aria-hidden="true"></div>
+  <div class="layout"><div class="main-content"><div class="container">
+
+    <header class="topbar">
+      <div class="brand"><a class="brand-text" href="/">← linkeen<small>print</small></a></div>
+      <div class="topbar-actions">
+        <button class="button" id="theme-toggle" type="button" aria-label="Toggle theme">◐</button>
+      </div>
+    </header>
+
+    <section class="archive-intro">
+      <p class="archive-eyebrow">Android · on campus wifi · no password</p>
+      <h1>print from your phone</h1>
+      <p class="hero-sub">share a PDF, hit print, tap your card at any printer</p>
+    </section>
+
+    <div class="print-wrap">
+      <a class="dl" href="https://github.com/Bane2007/campus-print/releases/latest/download/campusprint.apk">
+        Download Campus Print (Android)
+        <small>installs from a file · ~5 MB</small>
+      </a>
+
+      <ol class="steps">
+        <li>Open this page on your Android phone and tap the download button. Allow installing from this source when asked.</li>
+        <li>Open <b>Campus Print</b> and type your entry number once (e.g. 24a1eenb0077). It stays on your phone.</li>
+        <li>From any PDF, tap <b>Share → Campus Print</b> (or pick a file in the app), preview it, choose copies / sides / colour, hit <b>PRINT</b>.</li>
+        <li>Walk to any printer and release it with your card or PIN.</li>
+      </ol>
+
+      <div class="note">
+        <b>No password to print.</b> The job goes to your own pull queue; nothing prints until you release it at a printer.
+        You must be on campus wifi. The app can also show and delete your waiting jobs (that part asks you to log in once).
+      </div>
+
+      <p class="ios">iPhone isn't supported: Apple only allows installing apps through its paid developer program, so there's no free way to put this on iPhones. Use a campus PC or an Android phone.</p>
+    </div>
+
+    <footer class="footer">
+      <span class="footer-quote">linkeen · print</span>
+      <span>2026 ✿</span>
+    </footer>
+
+  </div></div></div>
+
+  <script src="shared.js?v=13"></script>
+  <script src="offline.js?v=6" defer></script>
+  <script src="overrides.js?v=3"></script>
+  <script src="announce.js?v=9" defer></script>
+</body>
+</html>

@@ -16,7 +16,7 @@
 // ============================================================
 
 // <offline-manifest> written by tools/build_offline.py, do not edit by hand
-const VERSION = "94fb002c3c6d";
+const VERSION = "1d2e197cf3d9";
 const SHELL = [
 "/404",
 "/admin-upload.js",
@@ -114,6 +114,7 @@ const SHELL = [
 "/overrides.js",
 "/planedit",
 "/planedit.js",
+"/print",
 "/push.js",
 "/rooms-data.js",
 "/rooms",
