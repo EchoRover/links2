@@ -253,11 +253,11 @@ const SCHEDULES = {
 };
 
 // ---------- Friday: the transport office's own sheet ----------
-// "Friday schedule.xlsx" (3 Nov 2026), ported from linkcs (EchoRover/links
-// a8fcc05). 10-min runs to 10:00, 15-min to 12:15, prayer break 12:30-1:15
-// (service resumes WITH 1:15), then 20-min runs, last day run 6:30 PM; after
-// 3:10 PM only Coaster 2/3/4 and Bus 3. Night shift same as Mon-Thu
-// (transport, 5 Nov). The two prayer rows are dropped here.
+// Friday sheet reissued 18 Dec 2026 (screenshot). Trips 12-13 are missing
+// on both sides (to campus 8:50/9:00, to dorms 9:20/9:30), so they are left
+// out. Prayer break 12:30-1:15, to-campus 1:40 PM (was 1:50), Bus 1-3 run
+// all day again. Night shift same as Mon-Thu (transport, 5 Nov). The two
+// prayer rows are dropped here.
 SCHEDULES.friday = {
     key: "friday",
     label: "Friday",
@@ -269,8 +269,8 @@ SCHEDULES.friday = {
             blocks: [
                 {
                     title: "Day shift — Friday sheet", tag: "day shift", tagTone: "day",
-                    rota: ["Coaster 1", "Coaster 2", "Coaster 3", "Coaster 4", "Bus 1", "Bus 2", "Bus 3", "Coaster 1", "Coaster 2", "Coaster 3", "Coaster 4", "Bus 1", "Bus 2", "Bus 3", "Coaster 1", "Coaster 2", "Coaster 3", "Coaster 4", "Bus 1", "Bus 2", "Bus 3", "Coaster 1", "Coaster 2", "Coaster 3", "Coaster 4", "Bus 1", "Bus 2", "Bus 3", "Coaster 1", "Coaster 2", "Coaster 3", "Coaster 4", "Bus 1", "Bus 2", "Bus 3", "Coaster 2", "Coaster 3", "Coaster 4", "Bus 3", "Coaster 2", "Coaster 3", "Coaster 4", "Bus 3", "Coaster 2", "Coaster 3"],
-                    times: ["07:00", "07:10", "07:20", "07:30", "07:40", "07:50", "08:00", "08:10", "08:20", "08:30", "08:40", "08:50", "09:00", "09:10", "09:20", "09:30", "09:40", "09:50", "10:00", "10:15", "10:30", "10:45", "11:00", "11:15", "11:30", "11:45", "12:00", "12:15", "13:15", "13:30", "13:50", "14:10", "14:30", "14:50", "15:10", "15:30", "15:50", "16:10", "16:30", "16:50", "17:10", "17:30", "17:50", "18:10", "18:30"],
+                    rota: ["Bus 1", "Bus 2", "Bus 3", "Coaster 1", "Coaster 2", "Coaster 3", "Coaster 4", "Bus 1", "Bus 2", "Bus 3", "Coaster 1", "Coaster 4", "Bus 1", "Bus 2", "Bus 3", "Coaster 1", "Coaster 2", "Coaster 3", "Coaster 4", "Bus 1", "Bus 2", "Bus 3", "Coaster 1", "Coaster 2", "Coaster 3", "Coaster 4", "Bus 1", "Bus 2", "Bus 3", "Coaster 1", "Coaster 2", "Coaster 3", "Coaster 4", "Bus 1", "Bus 2", "Bus 3", "Coaster 1", "Coaster 2", "Bus 1", "Bus 2", "Coaster 3", "Coaster 4", "Bus 3"],
+                    times: ["07:00", "07:10", "07:20", "07:30", "07:40", "07:50", "08:00", "08:10", "08:20", "08:30", "08:40", "09:10", "09:20", "09:30", "09:40", "09:50", "10:00", "10:15", "10:30", "10:45", "11:00", "11:15", "11:30", "11:45", "12:00", "12:15", "13:15", "13:30", "13:40", "14:10", "14:30", "14:50", "15:10", "15:30", "15:50", "16:10", "16:30", "16:50", "17:10", "17:30", "17:40", "18:10", "18:30"],
                 },
                 SCHEDULES.weekday.dirs.toCampus.blocks[1],
             ],
@@ -280,8 +280,8 @@ SCHEDULES.friday = {
             blocks: [
                 {
                     title: "Day shift — Friday sheet", tag: "day shift", tagTone: "day",
-                    rota: ["Coaster 1", "Coaster 2", "Coaster 3", "Coaster 4", "Bus 1", "Bus 2", "Bus 3", "Coaster 1", "Coaster 2", "Coaster 3", "Coaster 4", "Bus 1", "Bus 2", "Bus 3", "Coaster 1", "Coaster 2", "Coaster 3", "Coaster 4", "Bus 1", "Bus 2", "Bus 3", "Coaster 1", "Coaster 2", "Coaster 3", "Coaster 4", "Bus 1", "Bus 2", "Bus 3", "Coaster 1", "Coaster 2", "Coaster 3", "Coaster 4", "Bus 1", "Bus 2", "Bus 3", "Coaster 2", "Coaster 3", "Coaster 4", "Bus 3", "Coaster 2", "Coaster 3", "Coaster 4", "Bus 3"],
-                    times: ["07:30", "07:40", "07:50", "08:00", "08:10", "08:20", "08:30", "08:40", "08:50", "09:00", "09:10", "09:20", "09:30", "09:40", "09:50", "10:00", "10:00", "10:15", "10:30", "10:45", "11:00", "11:15", "11:30", "11:45", "12:00", "12:15", "13:15", "13:30", "13:50", "14:10", "14:30", "14:50", "15:10", "15:30", "15:50", "16:10", "16:30", "16:50", "17:10", "17:30", "17:50", "18:10", "18:30"],
+                    rota: ["Bus 1", "Bus 2", "Bus 3", "Coaster 1", "Coaster 2", "Coaster 3", "Coaster 4", "Bus 1", "Bus 2", "Bus 3", "Coaster 1", "Coaster 4", "Bus 1", "Bus 2", "Bus 3", "Coaster 1", "Coaster 2", "Coaster 3", "Coaster 4", "Bus 1", "Bus 2", "Bus 3", "Coaster 1", "Coaster 2", "Coaster 3", "Coaster 4", "Bus 1", "Bus 2", "Bus 3", "Coaster 1", "Coaster 2", "Coaster 3", "Coaster 4", "Bus 1", "Bus 2", "Bus 3", "Coaster 1", "Coaster 2", "Bus 1", "Bus 2", "Coaster 3"],
+                    times: ["07:30", "07:40", "07:50", "08:00", "08:10", "08:20", "08:30", "08:40", "08:50", "09:00", "09:10", "09:40", "09:50", "10:00", "10:00", "10:15", "10:30", "10:45", "11:00", "11:15", "11:30", "11:45", "12:00", "12:15", "13:15", "13:30", "13:50", "14:10", "14:30", "14:50", "15:10", "15:30", "15:50", "16:10", "16:30", "16:50", "17:10", "17:30", "17:50", "18:10", "18:30"],
                 },
                 SCHEDULES.weekday.dirs.toDorms.blocks[1],
             ],
